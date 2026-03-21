@@ -1,0 +1,42 @@
+---
+// src/components/Hero.astro
+import { Image } from 'astro:assets';
+import logoImage from '../assets/Therapist_profile.png';
+---
+
+<section class="relative max-w-7xl mx-auto px-6 py-20 md:py-32 flex flex-col md:flex-row items-center gap-12">
+    
+    <div class="flex-1 text-center md:text-left">
+        <span class="inline-block py-1 px-3 rounded-full bg-brand/10 text-brand-dark text-sm font-semibold tracking-wider mb-6">
+            WELCOME TO UNHOLD
+        </span>
+        
+        <h1 class="text-5xl md:text-7xl font-extrabold text-brand-dark tracking-tight leading-tight mb-6">
+            Find the space to <br class="hidden md:block" />
+            <span class="text-brand">heal and grow.</span>
+        </h1>
+        
+        <p class="text-lg md:text-xl text-stone-600 mb-10 max-w-2xl mx-auto md:mx-0">
+            Professional psychotherapy and counseling designed to help you navigate life's challenges with clarity, compassion, and resilience.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+            <a href="/services" class="w-full sm:w-auto px-8 py-4 bg-brand hover:bg-brand-dark text-white rounded-lg font-medium transition-all duration-300 shadow-md hover:shadow-lg text-center">
+                Book a Consultation
+            </a>
+            <a href="/about" class="w-full sm:w-auto px-8 py-4 bg-transparent border-2 border-brand text-brand-dark hover:bg-brand/10 rounded-lg font-medium transition-all duration-300 text-center">
+                Learn My Approach
+            </a>
+        </div>
+    </div>
+
+    <div class="flex-1 w-full relative mt-12 md:mt-0">
+        <div class="aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden bg-brand/20 relative z-10 border border-brand/30">
+
+            <Image src={logoImage} alt="Therapist Profile" class="w-full h-full object-cover" />
+        </div>
+        
+        <div class="absolute -z-10 top-6 -right-6 w-full h-full rounded-3xl border-2 border-brand/30 hidden md:block"></div>
+    </div>
+
+</section>

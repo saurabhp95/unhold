@@ -1,46 +1,136 @@
-# Astro Starter Kit: Basics
+# Unhold
+
+Unhold is a static Astro website for a psychotherapy and counseling practice. It presents the practice brand, introduces the therapeutic approach, lists services and rates, and includes a contact form UI for consultation inquiries.
+
+## Project Summary
+
+The site is built as a small multi-page marketing website:
+
+- `Home` (`/`): Hero section, service preview, and contact section.
+- `About` (`/about`): Therapeutic approach, specializations, and experience summary.
+- `Services` (`/services`): Individual and group therapy offerings, rates, and FAQ content.
+- Shared layout: Sticky navigation, mobile menu, footer, global Tailwind theme colors, and optimized local images.
+
+The contact form is currently frontend-only. It does not submit to an API or email service yet.
+
+## Tech Stack
+
+- Astro 6
+- Tailwind CSS 4 via the Vite plugin
+- TypeScript configuration through Astro
+- npm for dependency management
+
+## Requirements
+
+- Node.js `>=22.12.0`
+- npm
+
+Check your local versions:
 
 ```sh
-npm create astro@latest -- --template basics
+node --version
+npm --version
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Install Dependencies
 
-## 🚀 Project Structure
+From the project root:
 
-Inside of your Astro project, you'll see the following folders and files:
+```sh
+npm install
+```
+
+For a clean install that exactly follows `package-lock.json`, use:
+
+```sh
+npm ci
+```
+
+## Run Locally
+
+Start the Astro development server:
+
+```sh
+npm run dev
+```
+
+Astro will print the local URL in the terminal. By default, the site runs at:
 
 ```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+http://localhost:4321
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Build for Production
 
-## 🧞 Commands
+Create a static production build:
 
-All commands are run from the root of the project, from a terminal:
+```sh
+npm run build
+```
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+The generated site is written to:
 
-## 👀 Want to learn more?
+```text
+dist/
+```
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Preview the Production Build
+
+After building, preview the generated site locally:
+
+```sh
+npm run preview
+```
+
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the local development server. |
+| `npm run build` | Builds the static production site into `dist/`. |
+| `npm run preview` | Serves the production build locally for review. |
+| `npm run astro` | Runs Astro CLI commands. |
+
+## Project Structure
+
+```text
+.
+├── public/
+│   ├── favicon.ico
+│   └── favicon.svg
+├── src/
+│   ├── assets/
+│   │   ├── Therapist_profile.png
+│   │   ├── background.svg
+│   │   ├── astro.svg
+│   │   └── unhold_logo.png
+│   ├── components/
+│   │   ├── Contact.astro
+│   │   ├── Footer.astro
+│   │   ├── Hero.astro
+│   │   ├── Navbar.astro
+│   │   ├── ServicesPreview.astro
+│   │   └── Welcome.astro
+│   ├── layouts/
+│   │   └── Layout.astro
+│   ├── pages/
+│   │   ├── about.astro
+│   │   ├── index.astro
+│   │   └── services.astro
+│   └── styles/
+│       └── global.css
+├── astro.config.mjs
+├── package-lock.json
+├── package.json
+└── tsconfig.json
+```
+
+## Styling
+
+Global styling lives in `src/styles/global.css`. The custom Tailwind theme defines:
+
+- `brand-light`
+- `brand`
+- `brand-dark`
+
+These colors are used throughout the pages and shared components.

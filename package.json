@@ -17,10 +17,13 @@
     "@tailwindcss/vite": "^4.2.2",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "astro": "^6.0.6",
+    "astro": "^7.1.2",
     "drizzle-orm": "^0.45.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "tailwindcss": "^4.2.2"
+  },
+  "devDependencies": {
+    "@astrojs/vercel": "^11.0.3"
   }
 }

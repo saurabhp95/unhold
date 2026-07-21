@@ -4,5 +4,6 @@ export const consultations = sqliteTable('consulatations', {
     id: integer('id').primaryKey({ autoIncrement: true}),
     name: text('name').notNull(),
     email: text('email').notNull(),
+    message: text('message').notNull(),
     createdAt: text('created_at').default(new Date().toISOString())  
 });

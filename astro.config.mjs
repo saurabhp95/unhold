@@ -1,5 +1,5 @@
 // astro.config.mjs
-import { defineConfig } from 'astro/config';
+import { defineConfig, envField } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@astrojs/react';
 import vercel from '@astrojs/vercel'; // 1. Import this
@@ -11,4 +11,11 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   integrations: [react()],
+  env: {
+    schema: {
+      TURSO_CONN: envField.string({context: 'server', access: 'secret'}),
+      TURSO_TOKEN: envField.string({context: 'server', access: 'secret' }),
+
+    },
+  },
 });

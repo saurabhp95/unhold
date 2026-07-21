@@ -7,8 +7,8 @@ export const server = {
     submitMessage: defineAction ({
         input: z.object({
             name: z.string(),
-            email: z.string().email(),
-            message:z.string(),
+            email: z.string().email({ message: "Invalid email address" }),
+            message:z.string().min(5, { message: "Message too short" }).max(1000, { message: "Message too long" }),
         }),
         handler: async (input) => {
             //console.log("Action recieved, payload",input);

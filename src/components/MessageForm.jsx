@@ -8,7 +8,7 @@ export default function MessageForm() {
     // Grab the data directly from the DOM event
     const formData = new FormData(event.target);
     const data = Object.fromEntries(formData.entries());
-    console.log("Payload being sent:", data);
+    //console.log("Payload being sent:", data);
     // Now call the Astro Action
     const { error } = await actions.submitMessage(data);
     

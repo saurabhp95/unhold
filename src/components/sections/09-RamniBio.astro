@@ -1,0 +1,54 @@
+---
+// src/components/sections/09-RamniBio.astro
+import { Image } from 'astro:assets';
+import therapistImg from '../../assets/Therapist_profile.png';
+---
+
+<section id="ramni" class="p-8 md:p-16 border-b border-brand-border">
+  <!-- Chapter Marker -->
+  <div class="flex items-center gap-2 text-xs font-mono tracking-widest text-brand-muted uppercase mb-10 md:mb-16">
+    <span>09</span>
+    <span class="tracking-normal font-sans font-medium text-brand-dark/80">RAMNI</span>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+    <!-- Left Column: Portrait photo -->
+    <div class="md:col-span-5 flex justify-center md:justify-start">
+      <div class="relative w-full max-w-sm rounded-sm overflow-hidden border border-brand-border shadow-sm">
+        <Image 
+          src={therapistImg} 
+          alt="Ramni — Psychotherapist and Founder of Unhold" 
+          class="w-full h-auto object-cover grayscale contrast-105"
+        />
+      </div>
+    </div>
+
+    <!-- Right Column: Bio narrative -->
+    <div class="md:col-span-7 space-y-6">
+      <div>
+        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-brand-dark font-normal tracking-tight mb-2">
+          The person behind Unhold
+        </h2>
+        <p class="font-serif italic text-lg sm:text-xl text-brand">
+          I'm Ramni — a psychotherapist, group facilitator and wellbeing educator.
+        </p>
+      </div>
+
+      <div class="space-y-4 text-sm md:text-base text-brand-muted leading-relaxed max-w-xl">
+        <p>
+          My work sits at the intersection of the personal and the collective: the inner worlds we carry, the relationships we create, and the systems we participate in.
+        </p>
+        <p>
+          I work relationally and psychodynamically, which means I'm interested not only in what is happening, but in what might be happening underneath it — within us, between us and around us.
+        </p>
+      </div>
+
+      <div class="pt-4 border-t border-brand-border/60">
+        <a href="/about" class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-brand hover:text-brand-dark transition-colors">
+          <span>Read more about my work</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,9 +1,24 @@
 /* src/styles/global.css */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,300..700;1,300..700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  /* This automatically generates bg-brand-light, text-brand-dark, bg-brand, etc. */
-  --color-brand-light: #FDFBF7;
-  --color-brand: #e3a54f; 
-  --color-brand-dark: #b87b2e;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-script: 'Caveat', cursive;
+
+  --color-brand-light: #FBF8F3;
+  --color-brand-paper: #F5EFE6;
+  --color-brand-card: #FAF6EE;
+  --color-brand: #C88236; 
+  --color-brand-dark: #22201E;
+  --color-brand-muted: #6B655F;
+  --color-brand-border: #E8E1D5;
+  --color-brand-accent: #D47B36;
+}
+
+body {
+  background-color: var(--color-brand-light);
+  color: var(--color-brand-dark);
+  font-family: var(--font-sans);
 }

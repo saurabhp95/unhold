@@ -1,0 +1,97 @@
+---
+// src/components/sections/07-Organisations.astro
+---
+
+<section class="p-8 md:p-16 border-b border-brand-border">
+  <!-- Chapter Marker -->
+  <div class="flex items-center gap-2 text-xs font-mono tracking-widest text-brand-muted uppercase mb-10 md:mb-16">
+    <span>07</span>
+    <span class="tracking-normal font-sans font-medium text-brand-dark/80">FOR ORGANISATIONS</span>
+  </div>
+
+  <div class="space-y-12">
+    <!-- Header Title -->
+    <div>
+      <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl tracking-tight text-brand-dark uppercase font-normal">
+        People. Groups. Systems.
+      </h2>
+    </div>
+
+    <!-- 4 Pillar Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Pillar 1 -->
+      <div class="space-y-4">
+        <div class="w-10 h-10 rounded-full border border-brand/50 flex items-center justify-center text-brand">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl text-brand-dark">Reflective Leadership Spaces</h3>
+        <p class="text-xs md:text-sm text-brand-muted leading-relaxed">
+          For leaders navigating complexity, identity, power, responsibility and change.
+        </p>
+      </div>
+
+      <!-- Pillar 2 -->
+      <div class="space-y-4">
+        <div class="w-10 h-10 rounded-full border border-brand/50 flex items-center justify-center text-brand">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl text-brand-dark">Team & Group Facilitation</h3>
+        <p class="text-xs md:text-sm text-brand-muted leading-relaxed">
+          Helping teams notice relational patterns, conflict, stuckness and unspoken dynamics.
+        </p>
+      </div>
+
+      <!-- Pillar 3 -->
+      <div class="space-y-4">
+        <div class="w-10 h-10 rounded-full border border-brand/50 flex items-center justify-center text-brand">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl text-brand-dark">Experiential Learning</h3>
+        <p class="text-xs md:text-sm text-brand-muted leading-relaxed">
+          Workshops that make emotional and relational concepts practical.
+        </p>
+      </div>
+
+      <!-- Pillar 4 -->
+      <div class="space-y-4">
+        <div class="w-10 h-10 rounded-full border border-brand/50 flex items-center justify-center text-brand">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl text-brand-dark">Organisational Reflection</h3>
+        <p class="text-xs md:text-sm text-brand-muted leading-relaxed">
+          Creating spaces to think about culture, change and the emotional life of organisations.
+        </p>
+      </div>
+    </div>
+
+    <!-- Potential Topics Pill List -->
+    <div class="pt-8 border-t border-brand-border/60">
+      <span class="text-xs font-mono uppercase tracking-widest text-brand-muted block mb-4">POTENTIAL TOPICS</span>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-xs md:text-sm text-brand-dark/80">
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Emotional Intelligence</span>
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Boundaries</span>
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Energy & Work</span>
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Relationships at Work</span>
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Money & Meaning</span>
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Parenting & Work</span>
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Conflict & Difficult Conversations</span>
+        <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span> Mental Health & Wellbeing</span>
+      </div>
+    </div>
+
+    <div class="pt-2">
+      <a href="#contact" class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-brand hover:text-brand-dark transition-colors">
+        <span>Work with Unhold</span>
+        <span>→</span>
+      </a>
+    </div>
+  </div>
+</section>

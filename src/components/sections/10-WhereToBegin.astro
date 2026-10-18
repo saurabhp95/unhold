@@ -1,0 +1,137 @@
+---
+// src/components/sections/10-WhereToBegin.astro
+---
+
+<section id="contact" class="p-8 md:p-16 border-b border-brand-border bg-brand-light">
+  <!-- Chapter Marker -->
+  <div class="flex items-center gap-2 text-xs font-mono tracking-widest text-brand-muted uppercase mb-10 md:mb-16">
+    <span>10</span>
+    <span class="tracking-normal font-sans font-medium text-brand-dark/80">WHERE WOULD YOU LIKE TO BEGIN?</span>
+  </div>
+
+  <div class="space-y-16">
+    <!-- 5 Pathway Cards Matching Mockup -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+      <!-- Path 1: Therapy -->
+      <a 
+        href="/services" 
+        class="group p-6 rounded-sm bg-brand-card/50 border border-brand-border/70 hover:border-brand transition-all duration-200 flex flex-col justify-between min-h-[220px]"
+      >
+        <div class="space-y-4">
+          <!-- Stylized Seed / Sprout Icon -->
+          <div class="w-10 h-10 flex items-center justify-center text-brand">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M12 21a9 9 0 01-9-9c0-4.97 4.03-9 9-9 4.97 0 9 4.03 9 9 0 4.97-4.03 9-9 9z" stroke-dasharray="2 2"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 12c-2-3-1-6 2-7 1 3 0 6-2 7zm0 0c2 3 1 6-2 7-1-3 0-6 2-7z"/>
+            </svg>
+          </div>
+          <p class="font-serif text-lg text-brand-dark leading-snug">
+            I want to explore therapy
+          </p>
+        </div>
+        <div class="pt-4 text-brand group-hover:translate-x-1.5 transition-transform duration-200">
+          →
+        </div>
+      </a>
+
+      <!-- Path 2: Groups -->
+      <a 
+        href="#groups" 
+        class="group p-6 rounded-sm bg-brand-card/50 border border-brand-border/70 hover:border-brand transition-all duration-200 flex flex-col justify-between min-h-[220px]"
+      >
+        <div class="space-y-4">
+          <!-- Stylized Group Icon -->
+          <div class="w-10 h-10 flex items-center justify-center text-brand">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <circle cx="9" cy="7" r="3" stroke-width="1.25"/>
+              <circle cx="15" cy="7" r="3" stroke-width="1.25"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M5 20c0-3 3-5 7-5s7 2 7 5"/>
+            </svg>
+          </div>
+          <p class="font-serif text-lg text-brand-dark leading-snug">
+            I'm curious about groups
+          </p>
+        </div>
+        <div class="pt-4 text-brand group-hover:translate-x-1.5 transition-transform duration-200">
+          →
+        </div>
+      </a>
+
+      <!-- Path 3: Reflective Space -->
+      <a 
+        href="#groups" 
+        class="group p-6 rounded-sm bg-brand-card/50 border border-brand-border/70 hover:border-brand transition-all duration-200 flex flex-col justify-between min-h-[220px]"
+      >
+        <div class="space-y-4">
+          <!-- Stylized Zen / Swirl Spiral Icon -->
+          <div class="w-10 h-10 flex items-center justify-center text-brand">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M12 3a9 9 0 109 9c0-4.97-4.03-9-9-9zm0 4a5 5 0 105 5"/>
+            </svg>
+          </div>
+          <p class="font-serif text-lg text-brand-dark leading-snug">
+            I'm looking for a reflective space
+          </p>
+        </div>
+        <div class="pt-4 text-brand group-hover:translate-x-1.5 transition-transform duration-200">
+          →
+        </div>
+      </a>
+
+      <!-- Path 4: Organisation -->
+      <a 
+        href="#organisations" 
+        class="group p-6 rounded-sm bg-brand-card/50 border border-brand-border/70 hover:border-brand transition-all duration-200 flex flex-col justify-between min-h-[220px]"
+      >
+        <div class="space-y-4">
+          <!-- Stylized Community / Architecture Icon -->
+          <div class="w-10 h-10 flex items-center justify-center text-brand">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+            </svg>
+          </div>
+          <p class="font-serif text-lg text-brand-dark leading-snug">
+            I want to bring Unhold into my organisation
+          </p>
+        </div>
+        <div class="pt-4 text-brand group-hover:translate-x-1.5 transition-transform duration-200">
+          →
+        </div>
+      </a>
+
+      <!-- Path 5: Read/Library -->
+      <a 
+        href="#library" 
+        class="group p-6 rounded-sm bg-brand-card/50 border border-brand-border/70 hover:border-brand transition-all duration-200 flex flex-col justify-between min-h-[220px]"
+      >
+        <div class="space-y-4">
+          <!-- Stylized Open Book Icon -->
+          <div class="w-10 h-10 flex items-center justify-center text-brand">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <p class="font-serif text-lg text-brand-dark leading-snug">
+            I want to read
+          </p>
+        </div>
+        <div class="pt-4 text-brand group-hover:translate-x-1.5 transition-transform duration-200">
+          →
+        </div>
+      </a>
+    </div>
+
+    <!-- Center brand emblem at the bottom -->
+    <div class="pt-10 flex flex-col items-center justify-center gap-3">
+      <div class="w-10 h-10 rounded-full border border-brand/50 flex items-center justify-center text-brand">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2C8 2 6 5 6 9v5c0 3 2 6 6 6s6-3 6-6V9c0-4-2-7-6-7z" stroke-linecap="round"/>
+          <path d="M9 10c0-1.5 1.5-2.5 3-2.5s3 1 3 2.5v4" stroke-linecap="round"/>
+          <path d="M12 12v3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="font-serif italic text-sm text-brand-muted">Unhold with Ramni</p>
+      <p class="text-[11px] font-mono text-brand-muted/70 uppercase tracking-widest">Psychotherapy • Reflective Spaces • Systems</p>
+    </div>
+  </div>
+</section>

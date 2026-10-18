@@ -1,0 +1,95 @@
+---
+// src/components/sections/03-Self.astro
+---
+
+<section id="therapy" class="p-8 md:p-16 border-b border-brand-border">
+  <!-- Chapter Marker -->
+  <div class="flex items-center gap-2 text-xs font-mono tracking-widest text-brand-muted uppercase mb-10 md:mb-16">
+    <span>03</span>
+    <span class="tracking-normal font-sans font-medium text-brand-dark/80">SELF</span>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+    <!-- Left Column: Title & Philosophy -->
+    <div class="lg:col-span-7 space-y-8">
+      <div>
+        <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl tracking-tight text-brand-dark font-normal mb-6">
+          Begin within.
+        </h2>
+        
+        <div class="space-y-3 text-sm md:text-base text-brand-muted leading-relaxed max-w-xl">
+          <p>We all develop ways of being in the world.</p>
+          <p>Ways of protecting ourselves.</p>
+          <p>Ways of relating.</p>
+          <p>Ways of asking for what we need—or not asking.</p>
+          <p>Ways of dealing with conflict, desire, disappointment and uncertainty.</p>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-brand-border/40 text-sm md:text-base text-brand-dark/80 italic">
+          <p>Some of these ways once helped us.</p>
+          <p>Some may no longer do.</p>
+        </div>
+      </div>
+
+      <!-- Inquiries block -->
+      <div class="bg-brand-card/70 border border-brand-border/70 p-6 md:p-8 rounded-sm space-y-4">
+        <p class="text-xs uppercase tracking-wider text-brand-muted font-medium">Therapy is a space to become curious about the patterns beneath the patterns.</p>
+        <div class="space-y-2 text-sm md:text-base font-serif italic text-brand-dark">
+          <p>• How did I come to be this way?</p>
+          <p>• What happens between me and another person?</p>
+          <p>• What am I protecting?</p>
+          <p>• What might I want to do differently?</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Links to Therapy Modalities -->
+    <div class="lg:col-span-5 space-y-6 pt-4 lg:pt-16">
+      <!-- Continuous line decoration -->
+      <div class="hidden lg:block pb-6">
+        <svg viewBox="0 0 300 80" class="w-full h-12 text-brand/40" fill="none" stroke="currentColor">
+          <path d="M10 60 C80 10, 160 80, 240 20 C270 -5, 290 40, 295 50" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="space-y-4">
+        <a 
+          href="/services" 
+          class="group flex items-center justify-between p-4 md:p-5 border-b border-brand-border hover:border-brand transition-all duration-200"
+        >
+          <span class="text-base md:text-lg font-medium text-brand-dark group-hover:text-brand transition-colors">
+            Individual Psychotherapy
+          </span>
+          <span class="text-brand group-hover:translate-x-1.5 transition-transform duration-200">→</span>
+        </a>
+
+        <a 
+          href="/services" 
+          class="group flex items-center justify-between p-4 md:p-5 border-b border-brand-border hover:border-brand transition-all duration-200"
+        >
+          <span class="text-base md:text-lg font-medium text-brand-dark group-hover:text-brand transition-colors">
+            Relational Psychotherapy
+          </span>
+          <span class="text-brand group-hover:translate-x-1.5 transition-transform duration-200">→</span>
+        </a>
+
+        <a 
+          href="#groups" 
+          class="group flex items-center justify-between p-4 md:p-5 border-b border-brand-border hover:border-brand transition-all duration-200"
+        >
+          <span class="text-base md:text-lg font-medium text-brand-dark group-hover:text-brand transition-colors">
+            Psychotherapy Groups
+          </span>
+          <span class="text-brand group-hover:translate-x-1.5 transition-transform duration-200">→</span>
+        </a>
+      </div>
+
+      <div class="pt-4">
+        <a href="/services" class="inline-flex items-center gap-2 text-xs tracking-wider uppercase font-semibold text-brand hover:text-brand-dark transition-colors">
+          <span>Explore Therapy</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

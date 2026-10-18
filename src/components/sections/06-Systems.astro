@@ -1,0 +1,71 @@
+---
+// src/components/sections/06-Systems.astro
+---
+
+<section id="organisations" class="p-8 md:p-16 border-b border-brand-border bg-brand-light/40">
+  <!-- Chapter Marker -->
+  <div class="flex items-center gap-2 text-xs font-mono tracking-widest text-brand-muted uppercase mb-10 md:mb-16">
+    <span>06</span>
+    <span class="tracking-normal font-sans font-medium text-brand-dark/80">SYSTEMS</span>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <!-- Left Narrative Column -->
+    <div class="lg:col-span-7 space-y-6">
+      <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl tracking-tight text-brand-dark font-normal leading-tight">
+        Because the self doesn't exist in a vacuum.
+      </h2>
+
+      <div class="space-y-4 text-sm md:text-base text-brand-muted leading-relaxed max-w-xl">
+        <p>We live inside families, communities, cultures, workplaces and organisations.</p>
+        <p class="text-brand-dark font-medium">These systems shape us. And we shape them in return.</p>
+      </div>
+
+      <!-- Editorial Subsection: The Emotional Life of Organisations -->
+      <div class="pt-6 border-t border-brand-border/60 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-brand block">THE EMOTIONAL LIFE OF ORGANISATIONS</span>
+        
+        <p class="text-sm md:text-base text-brand-dark/90 leading-relaxed font-serif italic text-lg">
+          Organisations are more than structures, strategies and processes. They are groups of people.
+        </p>
+
+        <p class="text-sm text-brand-muted leading-relaxed">
+          People carrying histories, assumptions, anxieties, ambitions, identities and relationships into the room. Sometimes the thing getting in the way of the work isn't the strategy. It's what is happening between people.
+        </p>
+
+        <p class="text-sm text-brand-dark/90 leading-relaxed">
+          Unhold creates spaces for organisations, leaders and teams to slow down, notice what is happening beneath the surface, and think differently together.
+        </p>
+
+        <div class="pt-2">
+          <a href="#organisations" class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-brand hover:text-brand-dark transition-colors">
+            Explore for Organisations →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Interconnected Human Nodes Illustration -->
+    <div class="lg:col-span-5 flex justify-center">
+      <div class="w-full max-w-sm aspect-square relative flex items-center justify-center p-6">
+        <svg viewBox="0 0 350 350" class="w-full h-auto text-brand" fill="none" stroke="currentColor">
+          <!-- Constellation lines -->
+          <path d="M70 90 L175 60 L280 110 L250 240 L100 270 Z" stroke-width="0.8" stroke-dasharray="3 3" class="opacity-40"/>
+          <path d="M175 60 L175 180 L250 240" stroke-width="0.8" class="opacity-50"/>
+          <path d="M70 90 L175 180 L100 270" stroke-width="0.8" class="opacity-50"/>
+
+          <!-- Nodes (People silhouettes / stylized icons) -->
+          <circle cx="70" cy="90" r="14" fill="#FAF6EE" stroke="#C88236" stroke-width="1.2"/>
+          <circle cx="175" cy="60" r="16" fill="#FAF6EE" stroke="#C88236" stroke-width="1.2"/>
+          <circle cx="280" cy="110" r="14" fill="#FAF6EE" stroke="#C88236" stroke-width="1.2"/>
+          <circle cx="175" cy="180" r="20" fill="#FAF6EE" stroke="#C88236" stroke-width="1.4"/>
+          <circle cx="100" cy="270" r="15" fill="#FAF6EE" stroke="#C88236" stroke-width="1.2"/>
+          <circle cx="250" cy="240" r="16" fill="#FAF6EE" stroke="#C88236" stroke-width="1.2"/>
+
+          <!-- Center pulse -->
+          <circle cx="175" cy="180" r="28" stroke="#C88236" stroke-width="0.6" stroke-dasharray="2 2" class="opacity-40"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>

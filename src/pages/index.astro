@@ -1,15 +1,29 @@
 ---
 // FILE: src/pages/index.astro
 import Layout from '../layouts/Layout.astro';
-import Hero from '../components/Hero.astro';
-import Contact from '../components/Contact.astro';
-import ServicesPreview from '../components/ServicesPreview.astro';
-import MessageForm from '../components/MessageForm';
+import HeroEnter from '../components/sections/01-HeroEnter.astro';
+import WhatAreYouHolding from '../components/sections/02-WhatAreYouHolding.astro';
+import Self from '../components/sections/03-Self.astro';
+import Stories from '../components/sections/04-Stories.astro';
+import Between from '../components/sections/05-Between.astro';
+import Systems from '../components/sections/06-Systems.astro';
+import Organisations from '../components/sections/07-Organisations.astro';
+import Framework from '../components/sections/08-Framework.astro';
+import RamniBio from '../components/sections/09-RamniBio.astro';
+import WhereToBegin from '../components/sections/10-WhereToBegin.astro';
 ---
 
-<Layout title="Home">
-    <Hero />
-    <ServicesPreview /> 
-    <Contact />
-    
+<Layout title="Unhold with Ramni — Psychotherapy, Groups & Systems">
+  <div class="max-w-6xl mx-auto border-x border-brand-border bg-brand-light shadow-sm">
+    <HeroEnter />
+    <WhatAreYouHolding />
+    <Self />
+    <Stories />
+    <Between />
+    <Systems />
+    <Organisations />
+    <Framework />
+    <RamniBio />
+    <WhereToBegin />
+  </div>
 </Layout>

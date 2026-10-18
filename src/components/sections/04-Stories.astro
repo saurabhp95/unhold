@@ -1,0 +1,101 @@
+---
+// src/components/sections/04-Stories.astro
+---
+
+<section id="library" class="p-8 md:p-16 border-b border-brand-border bg-brand-light/50">
+  <!-- Chapter Marker -->
+  <div class="flex items-center gap-2 text-xs font-mono tracking-widest text-brand-muted uppercase mb-10 md:mb-16">
+    <span>04</span>
+    <span class="tracking-normal font-sans font-medium text-brand-dark/80">STORIES</span>
+  </div>
+
+  <div class="space-y-12">
+    <!-- Top Row: Narrative and Sticky Notes -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl tracking-tight text-brand-dark font-normal">
+          Then there are the stories.
+        </h2>
+        <div class="text-sm md:text-base text-brand-muted space-y-1">
+          <p>We don't only carry experiences.</p>
+          <p class="font-medium text-brand-dark">We carry meanings.</p>
+        </div>
+      </div>
+
+      <!-- Sticky Notes Cluster -->
+      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 pt-2">
+        <!-- Note 1 -->
+        <div class="bg-[#FAF3E0] p-6 shadow-sm border border-[#E9DFCE] rotate-[-2deg] rounded-sm flex flex-col justify-between min-h-[140px] hover:rotate-0 transition-transform duration-200">
+          <span class="font-script text-2xl text-brand-dark leading-tight">
+            I'm the responsible one.
+          </span>
+          <span class="text-[10px] uppercase font-mono tracking-wider text-brand-muted/70">Origin: Family</span>
+        </div>
+
+        <!-- Note 2 -->
+        <div class="bg-[#F8F5EE] p-6 shadow-sm border border-[#E8E1D5] rotate-[1.5deg] rounded-sm flex flex-col justify-between min-h-[140px] hover:rotate-0 transition-transform duration-200">
+          <p class="text-xs text-brand-muted mb-2">Internal Script:</p>
+          <span class="font-serif italic text-base text-brand-dark">
+            "I shouldn't need anyone."
+          </span>
+          <span class="font-serif italic text-xs text-brand-muted mt-2">
+            "Good people don't get angry."
+          </span>
+        </div>
+
+        <!-- Note 3 / List snippet -->
+        <div class="bg-[#FFFDF9] p-6 shadow-sm border border-[#EBE3D3] rotate-[-1deg] rounded-sm min-h-[140px] hover:rotate-0 transition-transform duration-200 space-y-2">
+          <p class="font-serif text-xs text-brand-muted italic">Women should...</p>
+          <p class="font-serif text-xs text-brand-muted italic">Men should...</p>
+          <p class="font-serif text-xs text-brand-muted italic">My family is...</p>
+          <p class="font-serif text-xs text-brand-muted italic">People like us don't...</p>
+          <div class="pt-2 border-t border-brand-border/40">
+            <span class="font-script text-lg text-brand block leading-snug">
+              If I stop performing, what will remain?
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- The Unhold Library Block -->
+    <div class="pt-10 border-t border-brand-border/70">
+      <div class="mb-6 flex items-baseline justify-between">
+        <span class="text-xs font-mono uppercase tracking-widest text-brand-muted">THE UNHOLD LIBRARY</span>
+        <a href="#library" class="text-xs tracking-wider uppercase font-semibold text-brand hover:text-brand-dark transition-colors">
+          Enter the Library →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="border-t border-brand-border pt-4 space-y-2">
+          <h3 class="font-serif text-lg text-brand-dark">Stories We Carry</h3>
+          <p class="text-xs text-brand-muted leading-relaxed">
+            Essays about identity, relationships, work and culture.
+          </p>
+        </div>
+
+        <div class="border-t border-brand-border pt-4 space-y-2">
+          <h3 class="font-serif text-lg text-brand-dark">Field Notes</h3>
+          <p class="text-xs text-brand-muted leading-relaxed">
+            Observations from groups, organisations and everyday life.
+          </p>
+        </div>
+
+        <div class="border-t border-brand-border pt-4 space-y-2">
+          <h3 class="font-serif text-lg text-brand-dark">Conversations</h3>
+          <p class="text-xs text-brand-muted leading-relaxed">
+            With therapists, founders, artists, leaders and others thinking deeply about how we live.
+          </p>
+        </div>
+
+        <div class="border-t border-brand-border pt-4 space-y-2">
+          <h3 class="font-serif text-lg text-brand-dark">Unholding Questions</h3>
+          <p class="text-xs text-brand-muted leading-relaxed">
+            Small provocations for reflection and self-inquiry.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -15,3 +15,5 @@
   Run npx @astrojs/upgrade to update
 
 15:10:24 [200] / 18ms
+15:18:50 [watch] /src/styles/global.css
+15:19:19 [watch] .vercel/output/static/index.html

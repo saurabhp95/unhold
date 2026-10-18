@@ -1,5 +1,7 @@
 ---
 // FILE: src/pages/index.astro
+export const prerender = true;
+
 import Layout from '../layouts/Layout.astro';
 import HeroEnter from '../components/sections/01-HeroEnter.astro';
 import WhatAreYouHolding from '../components/sections/02-WhatAreYouHolding.astro';
@@ -12,6 +14,7 @@ import Framework from '../components/sections/08-Framework.astro';
 import RamniBio from '../components/sections/09-RamniBio.astro';
 import WhereToBegin from '../components/sections/10-WhereToBegin.astro';
 ---
+
 
 <Layout title="Unhold with Ramni — Psychotherapy, Groups & Systems">
   <div class="max-w-6xl mx-auto border-x border-brand-border bg-brand-light shadow-sm">
